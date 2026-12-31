@@ -53,11 +53,11 @@
 [Protocols]
   gEdkiiFormDisplayEngineProtocolGuid   ## PRODUCES
   gEfiHiiPopupProtocolGuid              ## PRODUCES
-  gEfiGraphicsOutputProtocolGuid        ## CONSUMES
+  gEfiGraphicsOutputProtocolGuid        ## SOMETIMES_CONSUMES
   gEdkiiFormBrowserExProtocolGuid       ## CONSUMES
 
 [Depex]
-  gEfiHiiDatabaseProtocolGuid AND gEfiHiiConfigRoutingProtocolGuid AND gEfiGraphicsOutputProtocolGuid
+  gEfiHiiDatabaseProtocolGuid AND gEfiHiiConfigRoutingProtocolGuid
 
 [Pcd]
   gLvglPkgTokenSpaceGuid.PcdLvglHelpPaneWidthPct

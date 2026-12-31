@@ -201,6 +201,12 @@ LvglDisplayEngineUnload (
 {
   EFI_STATUS  Status;
 
+  gBS->UninstallProtocolInterface (
+         mPrivateData.Handle,
+         &gEfiHiiPopupProtocolGuid,
+         &mHiiPopup
+         );
+
   Status = gBS->UninstallProtocolInterface (
                   mPrivateData.Handle,
                   &gEdkiiFormDisplayEngineProtocolGuid,
